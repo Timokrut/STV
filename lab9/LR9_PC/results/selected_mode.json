@@ -1,0 +1,17 @@
+{
+  "selected_at": "2026-12-11T22:38:14+03:00",
+  "based_on": [
+    "val_raw",
+    "val_otsu",
+    "val_adaptive"
+  ],
+  "mode": "raw",
+  "criteria": "Maximum OCR exact matches and minimum CER on val; tied OCR false reads.",
+  "psm": 7,
+  "lang": "eng",
+  "brightness": 1.0,
+  "blur": 0,
+  "resolution": 1.0,
+  "jpeg": 0,
+  "code_area": "full"
+}
