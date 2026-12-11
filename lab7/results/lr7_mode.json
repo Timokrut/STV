@@ -1,0 +1,13 @@
+{
+  "run": "v05_b",
+  "weights": "weights/best.pt",
+  "dataset": "dataset_v2",
+  "imgsz": 640,
+  "epochs": 40,
+  "hsv_v": 0.3,
+  "valid_map50_lab6": 0.03751306468972298,
+  "valid_map50_95_lab6": 0.013157923531309155,
+  "conf": 0.15,
+  "nms_iou": 0.7,
+  "match_iou": 0.5
+}
