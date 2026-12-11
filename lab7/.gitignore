@@ -1,0 +1,9 @@
+/.venv/
+__pycache__/
+*.py[cod]
+*.cache
+/runs/
+/results/lr7_video*/
+/video_closeups/
+!/data/video/test_video.mp4
+!/weights/best.pt

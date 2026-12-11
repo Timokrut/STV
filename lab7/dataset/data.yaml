@@ -1,0 +1,7 @@
+train: null
+val: valid/images
+test: test/images
+names:
+  0: dent
+  1: rust
+  2: scratch
